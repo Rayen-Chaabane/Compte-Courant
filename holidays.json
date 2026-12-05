@@ -1,0 +1,10 @@
+[
+  {"name": "Jour de l'An",              "start": "01-01", "days": 1},
+  {"name": "Révolution",                "start": "01-14", "days": 1},
+  {"name": "Indépendance",              "start": "03-20", "days": 1},
+  {"name": "Martyrs",                   "start": "04-09", "days": 1},
+  {"name": "République",                "start": "07-25", "days": 1},
+  {"name": "Aïd El Fitr (TD)",          "start": "08-11", "days": 2},
+  {"name": "Fête de la Femme",          "start": "08-13", "days": 1},
+  {"name": "Évacuation",                "start": "10-15", "days": 1}
+]
