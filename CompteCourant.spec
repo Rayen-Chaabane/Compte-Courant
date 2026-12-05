@@ -5,7 +5,7 @@ a = Analysis(
     ['app.py'],
     pathex=[],
     binaries=[],
-    datas=[('holidays.json', '.'), ('logo.png', '.')],
+    datas=[('holidays.json', '.'), ('settings.json', '.')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
