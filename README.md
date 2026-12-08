@@ -12,7 +12,8 @@ L'application permet à l'utilisateur d'enregistrer ses opérations bancaires, d
 - **Interface conviviale et facile à utiliser 
 - **Automatisation des calculs
 - **Historique et suivi
-- 
+- cntrl+E to export csv file
+- 2 click pour modifer le operation
 L'objectif principal de ce projet est donc de proposer un outil pratique, organisé et facile à utiliser, qui combine la gestion des opérations bancaires, la sauvegarde des données, l'automatisation des calculs et leur représentation graphique.
 
 
